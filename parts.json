@@ -1,0 +1,18 @@
+{
+ "tefl2": {
+  "title": "TeacherRecord",
+  "parts": [
+   {
+    "file": "course-tefl2-part-1.mp3",
+    "bytes": 3261089,
+    "secs": 543,
+    "lessons": [
+     [
+      "tefl2-01",
+      "كورس TEFL العملي ١: ليه الإنجليزي؟ اللغة والعالم"
+     ]
+    ]
+   }
+  ]
+ }
+}
